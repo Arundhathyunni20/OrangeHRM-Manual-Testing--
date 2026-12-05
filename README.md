@@ -30,7 +30,7 @@ To identify functional defects and validate key modules through manual testing.
 - Microsoft Excel
 - Google Chrome
 - GitHub
-- 
+
 5) Project Documentation
 The Excel report contains:
 1. Test Scenarios
