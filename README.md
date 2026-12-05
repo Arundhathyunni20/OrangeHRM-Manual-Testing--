@@ -39,7 +39,7 @@ The Excel report contains:
 4. Bug Tracking Report
 
 Screenshots
-Screenshots captured during testing are available inside the `OrangeHRM_Testing_Project/Screenshots` folder.
+captured during testing are available inside the `OrangeHRM_Testing_Project/Screenshots` folder.
 
 Project Type
 Manual Testing – Individual Project
